@@ -13,6 +13,7 @@ Fix Step 1: Created /etc/udev/rules.d/10-persistent-names.rules file with the fo
 SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="00:25:90:85:cb:7c", ATTR{type}=="1", NAME="eth0"
 SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="00:25:90:85:cb:7d", ATTR{type}=="1", NAME="eth1"
 SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="00:25:90:85:cb:7e", ATTR{type}=="1", NAME="eth2"
+
 SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="00:25:90:85:cb:7f", ATTR{type}=="1",  NAME="eth3"
 
 Fix Step 2: Modified /etc/network/interfaces file to initialize bridging to the new interface names:
