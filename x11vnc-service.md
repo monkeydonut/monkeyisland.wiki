@@ -11,9 +11,9 @@ PartOf=display-manager.service
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/x11vnc -xkb -repeat -allow 127.0.0.1 -display :0 -auth guess -rfbauth /etc/X11/x11vnc.passwd -rfbport 5900 -forever -loop -o /var/log/x11vnc.log
-Restart=on-failure
-RestartSec=10
+ExecStart=/usr/bin/x11vnc -xkb -reopen -auth /run/user/131/gdm/Xauthority -rfbauth /etc/x11vnc.pass -rfbport 5900 -forever -scale 1920x1080
 
 [Install]
-WantedBy=graphical.target
+WantedBy=multi-user.target
+
+#Note: must run "ps -aux | grep gdm" to determine -auth run location.  Will be different for each flavor of linux.
