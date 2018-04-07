@@ -16,4 +16,4 @@ ExecStart=/usr/bin/x11vnc -xkb -reopen -auth /run/user/131/gdm/Xauthority -rfbau
 [Install]
 WantedBy=multi-user.target
 
-#Note: must run "ps -aux | grep gdm" to determine -auth run location.  Will be different for each flavor of linux.
+#Note: must run "ps -aux | grep gdm" to determine -auth run location.  Will be different for each flavor of linux(gdm, kdm, etc).
