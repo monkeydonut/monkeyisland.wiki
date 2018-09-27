@@ -1,0 +1,1 @@
+Seriously considering moving virtualization backend from Proxmox to oVirt based on limited capabilities of Proxmox networking AND inability to get PCI passthrough working correctly for Windows machines.
